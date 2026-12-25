@@ -8,6 +8,10 @@ Turn a week of raw phone clips into a 1-3 minute vertical (9:16) vlog draft, aut
 scene detection, Chinese ASR subtitles, heuristic scoring, an ffmpeg compositor, and a local
 web UI where you pick which clips make the cut.
 
+**[Interactive demo · Try the storyboard →](https://haiiibin.github.io/lab/#cut)**
+
+Pick illustrated shots and preview the timing of a short cut. Runs in the browser without an install.
+
 **Status: WIP (Phase 3 of 5 in progress).** Personal project; interfaces may change without notice.
 
 ## How it works
